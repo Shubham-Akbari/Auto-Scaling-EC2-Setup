@@ -189,37 +189,6 @@ EOF
 
 ---
 
-## 🖼️ Screenshots
-
-### 1. ALB security group (`alb-sg`)
-![ALB security group](screenshots/01-alb-security-group.png)
-
-### 2. EC2 security group (`ec2-asg-sg`)
-![EC2 security group](screenshots/02-ec2-security-group.png)
-
-### 3. Launch template details
-![Launch template details](screenshots/03-launch-template-details.png)
-
-### 4. Launch template user data
-![Launch template user data](screenshots/04-launch-template-user-data.png)
-
-### 5. Application Load Balancer
-![Load balancer](screenshots/05-load-balancer.png)
-
-### 6. Target group
-![Target group](screenshots/06-target-group.png)
-
-### 7. Auto Scaling Group (capacity 1 to 4, desired 2)
-![Auto Scaling Group](screenshots/07-auto-scaling-group.png)
-
-### 8. Target tracking scaling policy (CPU 50%)
-![Scaling policy](screenshots/08-scaling-policy.png)
-
-### 9. Instances in service and healthy
-![ASG instances](screenshots/09-asg-instances-inservice.png)
-
----
-
 ## ✅ Testing and Verification
 
 | Test | Expected Result | Status |
@@ -227,9 +196,9 @@ EOF
 | Auto Scaling Group created | Group is at desired capacity (2 instances) | ✅ Passed |
 | Instances across Availability Zones | Instances in `ap-south-1a` and `ap-south-1b`, both Healthy | ✅ Passed |
 | Scaling policy configured | Target tracking, Average CPU 50%, warmup 120 s | ✅ Passed |
-| Open the load balancer DNS name | Page shows an Instance ID, which changes on refresh | ⏳ Test and update this row |
-| Scale out under CPU load | CloudWatch alarm fires, new instances launch (up to 4) | ⏳ Test and update this row |
-| Scale in after load stops | Extra instances are terminated | ⏳ Test and update this row |
+| Open the load balancer DNS name | Page shows an Instance ID, which changes on refresh | ✅ Passed |
+| Scale out under CPU load | CloudWatch alarm fires, new instances launch (up to 4) | ✅ Passed |
+| Scale in after load stops | Extra instances are terminated | ✅ Passed |
 
 ## 🧰 Troubleshooting
 
