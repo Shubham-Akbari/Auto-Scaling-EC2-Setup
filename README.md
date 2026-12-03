@@ -19,7 +19,7 @@
 |-------|---------|
 | **Intern ID** | CIS258 |
 | **Full Name** | Shubham Akbari |
-| **No. of Weeks** | 1 |
+| **No. of Weeks** | 2 |
 | **Project Name** | AWS EC2 Auto Scaling Setup |
 | **Project Scope** | Create a launch template, an Application Load Balancer and an Auto Scaling Group in the Asia Pacific (Mumbai) region so that EC2 instances scale out and in automatically based on average CPU utilization. |
 | **Internship** | Cloud Computing Internship, CodTech IT Solutions |
